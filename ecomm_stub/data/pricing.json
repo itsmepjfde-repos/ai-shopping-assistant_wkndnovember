@@ -1,0 +1,182 @@
+[
+  {
+    "product_id": 1,
+    "price": 2558.56,
+    "discount_percent": 16,
+    "final_price": 2149.19
+  },
+  {
+    "product_id": 2,
+    "price": 2822.6,
+    "discount_percent": 30,
+    "final_price": 1975.82
+  },
+  {
+    "product_id": 3,
+    "price": 2941.06,
+    "discount_percent": 28,
+    "final_price": 2117.56
+  },
+  {
+    "product_id": 4,
+    "price": 2809.74,
+    "discount_percent": 13,
+    "final_price": 2444.47
+  },
+  {
+    "product_id": 5,
+    "price": 2785.28,
+    "discount_percent": 26,
+    "final_price": 2061.11
+  },
+  {
+    "product_id": 6,
+    "price": 2887.29,
+    "discount_percent": 15,
+    "final_price": 2454.2
+  },
+  {
+    "product_id": 7,
+    "price": 2885.54,
+    "discount_percent": 14,
+    "final_price": 2481.56
+  },
+  {
+    "product_id": 8,
+    "price": 2500.27,
+    "discount_percent": 2,
+    "final_price": 2450.26
+  },
+  {
+    "product_id": 9,
+    "price": 1430.93,
+    "discount_percent": 3,
+    "final_price": 1388.0
+  },
+  {
+    "product_id": 10,
+    "price": 824.28,
+    "discount_percent": 28,
+    "final_price": 593.48
+  },
+  {
+    "product_id": 11,
+    "price": 1877.63,
+    "discount_percent": 10,
+    "final_price": 1689.87
+  },
+  {
+    "product_id": 12,
+    "price": 1672.88,
+    "discount_percent": 11,
+    "final_price": 1488.86
+  },
+  {
+    "product_id": 13,
+    "price": 2570.3,
+    "discount_percent": 23,
+    "final_price": 1979.13
+  },
+  {
+    "product_id": 14,
+    "price": 2201.98,
+    "discount_percent": 23,
+    "final_price": 1695.52
+  },
+  {
+    "product_id": 15,
+    "price": 996.26,
+    "discount_percent": 17,
+    "final_price": 826.9
+  },
+  {
+    "product_id": 16,
+    "price": 1431.72,
+    "discount_percent": 4,
+    "final_price": 1374.45
+  },
+  {
+    "product_id": 17,
+    "price": 44079.51,
+    "discount_percent": 18,
+    "final_price": 36145.2
+  },
+  {
+    "product_id": 18,
+    "price": 30494.79,
+    "discount_percent": 22,
+    "final_price": 23785.94
+  },
+  {
+    "product_id": 19,
+    "price": 37270.84,
+    "discount_percent": 13,
+    "final_price": 32425.63
+  },
+  {
+    "product_id": 20,
+    "price": 37975.47,
+    "discount_percent": 18,
+    "final_price": 31139.89
+  },
+  {
+    "product_id": 21,
+    "price": 39969.1,
+    "discount_percent": 3,
+    "final_price": 38770.03
+  },
+  {
+    "product_id": 22,
+    "price": 40127.17,
+    "discount_percent": 24,
+    "final_price": 30496.65
+  },
+  {
+    "product_id": 23,
+    "price": 47508.67,
+    "discount_percent": 12,
+    "final_price": 41807.63
+  },
+  {
+    "product_id": 24,
+    "price": 35172.87,
+    "discount_percent": 13,
+    "final_price": 30600.4
+  },
+  {
+    "product_id": 25,
+    "price": 48524.66,
+    "discount_percent": 15,
+    "final_price": 41245.96
+  },
+  {
+    "product_id": 26,
+    "price": 40359.74,
+    "discount_percent": 0,
+    "final_price": 40359.74
+  },
+  {
+    "product_id": 27,
+    "price": 2284.84,
+    "discount_percent": 4,
+    "final_price": 2193.45
+  },
+  {
+    "product_id": 28,
+    "price": 4868.54,
+    "discount_percent": 16,
+    "final_price": 4089.57
+  },
+  {
+    "product_id": 29,
+    "price": 3614.46,
+    "discount_percent": 19,
+    "final_price": 2927.71
+  },
+  {
+    "product_id": 30,
+    "price": 5819.24,
+    "discount_percent": 15,
+    "final_price": 4946.35
+  }
+]

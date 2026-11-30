@@ -1,0 +1,186 @@
+
+Build a LangChain-Based Agentic AI Shopping Assistant
+Create a production-style Agentic AI Shopping Assistant using Python and LangChain.
+Objective
+The application should accept a natural language shopping requirement from a customer and autonomously identify the intent, extract shopping constraints, invoke the appropriate tools, analyse the results, compare products, and provide intelligent recommendations with reasoning.
+Example customer requests:
+
+- "I need a black jean with price less than ₹2000 and good quality."
+- "I need a mobile phone with good performance, excellent reviews and ratings."
+- "Suggest sports shoes suitable for running under ₹3000."
+- "I need a laptop for programming with at least 16GB RAM and good customer reviews."
+The application must follow Agentic AI principles and LangChain best practices.
+
+
+Available APIs / Tools - Refer to ecomm_stub folder or http://127.0.0.1:8000/openapi.json which has the reqruied details.
+
+Agent Responsibilities
+1. Intent Identification
+The agent must identify:
+
+- Product category
+- Desired attributes
+- Budget constraints
+- Colour preferences
+- Brand preferences
+- Review requirements
+- Rating requirements
+- Performance expectations
+- Availability requirements
+Example:
+Input: "I need a black jean with price less than ₹2000 and good quality"
+Structured Output:
+{ "category": "jeans", "colour": "black", "max_price": 2000, "quality_requirement": true }
+
+
+2. Query Planning Agent
+Create a planning step before tool execution.
+The planner should determine:
+
+- Which APIs must be called
+- In which sequence
+- Whether parallel execution is possible
+Example:
+Step 1: Search products
+Step 2: For shortlisted products call in parallel:
+
+- Pricing API
+- Inventory API
+- Reviews API
+Step 3: Aggregate results
+Step 4: Rank products
+Step 5: Generate recommendation
+
+
+3. Tool Calling Agent
+Implement LangChain Tool abstractions for:
+
+- ProductSearchTool
+- ProductDetailsTool
+- PricingTool
+- InventoryTool
+- ReviewsTool
+Requirements:
+
+- Structured tool schemas using Pydantic
+- Proper input validation
+- Retry logic
+- Timeout handling
+- Error handling
+- Logging
+
+
+4. Product Enrichment
+For each shortlisted product enrich data using:
+
+- Product metadata
+- Price
+- Availability
+- Rating
+- Review sentiment
+Merged product model:
+{ "id": "", "name": "", "category": "", "price": 0, "availability": "", "rating": 0, "review_count": 0, "sentiment_score": 0, "features": [] }
+
+
+5. Recommendation Engine
+Create an LLM-powered recommendation engine.
+The recommendation engine should:
+
+- Evaluate customer requirements
+- Score each product
+- Remove out-of-stock items
+- Apply budget constraints
+- Prioritize high rating and review sentiment
+- Rank products
+Scoring factors:
+
+- Requirement match
+- Price fit
+- Rating score
+- Reviews sentiment
+- Availability
+
+
+6. Comparison Generation
+Generate a structured comparison table.
+Example:
+Product	Price	Rating	Reviews	Availability
+Product A	₹1800	4.6	500+	In Stock
+Product B	₹1950	4.4	300+	In Stock
+
+
+
+7. Recommendation Reasoning
+For every recommendation provide reasoning.
+Example:
+Recommended Product: Levi's Black Slim Fit Jeans
+Reasoning:
+
+- Matches requested black colour
+- Price is ₹1899 (within budget)
+- Rating 4.6/5
+- Positive customer sentiment
+- Currently in stock
+- Highest overall match score among shortlisted products
+
+
+8. Final Response Format
+Return:
+{ "customer_query": "", "identified_requirements": {}, "recommended_products": [], "comparison": [], "recommendation_reasoning": [], "confidence_score": "" }
+
+
+LangChain Architecture Requirements
+Use:
+
+- LangChain Expression Language (LCEL)
+- LangChain Tools
+- Agent Executor
+- Structured Output Parser
+- Pydantic Models
+- Runnable Sequences
+- Runnable Parallel
+- ChatOpenAI / AzureChatOpenAI
+- Prompt Templates
+- Output Parsers
+Recommended flow:
+User Query ↓ Intent Extraction Chain ↓ Planning Agent ↓ Product Search Tool ↓ Parallel Tool Execution (Pricing + Inventory + Reviews) ↓ Data Aggregation Node ↓ Recommendation LLM ↓ Comparison Generator ↓ Final Response
+
+
+Non-Functional Requirements
+
+- Python 3.12+
+- LangChain latest version
+- Async tool execution
+- Dependency injection
+- Configuration-driven design
+- Structured logging
+- Unit-testable architecture
+- Clean separation of: 
+- Agents
+- Chains
+- Tools
+- Services
+- Prompts
+- Models
+- Production-ready folder structure
+- Environment-variable based configuration
+
+
+Deliverables
+Generate:
+
+1. Complete project structure
+2. requirements.txt
+3. Pydantic models
+4. LangChain tools
+5. Prompt templates
+6. Agent orchestration logic
+7. API client implementations
+8. Recommendation engine
+9. Comparison generator
+10. Main application entry point
+11. Sample execution workflow
+12. Unit test examples
+13. Logging and error handling strategy
+14. LangSmith integration for tracing and observability
+Follow LangChain and Agent Engineering best practices throughout the implementation

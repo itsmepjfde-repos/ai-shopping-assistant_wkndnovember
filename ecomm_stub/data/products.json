@@ -1,0 +1,542 @@
+[
+  {
+    "product_id": 1,
+    "name": "Classic Black Slim Jeans",
+    "description": "Slim-fit black jeans with stretch denim and a clean everyday finish.",
+    "category": "Fashion",
+    "brand": "DenimCo",
+    "tags": [
+      "jeans",
+      "black jeans",
+      "denim",
+      "pants"
+    ],
+    "color": "Black",
+    "quality": "Premium",
+    "performance": "Comfort stretch",
+    "occasion": "Casual",
+    "gender": "Men"
+  },
+  {
+    "product_id": 2,
+    "name": "Women Black High-Rise Jeans",
+    "description": "High-rise black jeans with soft, durable denim for everyday wear.",
+    "category": "Fashion",
+    "brand": "UrbanStyle",
+    "tags": [
+      "jeans",
+      "black jeans",
+      "women jeans",
+      "denim"
+    ],
+    "color": "Black",
+    "quality": "Good",
+    "performance": "Soft stretch",
+    "occasion": "Casual",
+    "gender": "Women"
+  },
+  {
+    "product_id": 3,
+    "name": "Blue Straight-Fit Jeans",
+    "description": "Classic straight-fit blue jeans made for daily comfort.",
+    "category": "Fashion",
+    "brand": "DenimCo",
+    "tags": [
+      "jeans",
+      "blue jeans",
+      "denim",
+      "pants"
+    ],
+    "color": "Blue",
+    "quality": "Good",
+    "performance": "Regular comfort",
+    "occasion": "Casual",
+    "gender": "Unisex"
+  },
+  {
+    "product_id": 4,
+    "name": "Women Distressed Skinny Jeans",
+    "description": "Stretch skinny jeans with a stylish distressed finish.",
+    "category": "Fashion",
+    "brand": "UrbanStyle",
+    "tags": [
+      "jeans",
+      "skinny jeans",
+      "distressed",
+      "denim"
+    ],
+    "color": "Light Blue",
+    "quality": "Good",
+    "performance": "Flexible fit",
+    "occasion": "Party",
+    "gender": "Women"
+  },
+  {
+    "product_id": 5,
+    "name": "Men Relaxed-Taper Jeans",
+    "description": "Relaxed-taper jeans in a versatile dark wash.",
+    "category": "Fashion",
+    "brand": "DenimCo",
+    "tags": [
+      "jeans",
+      "men jeans",
+      "relaxed",
+      "denim"
+    ],
+    "color": "Dark Blue",
+    "quality": "Premium",
+    "performance": "All-day comfort",
+    "occasion": "Casual",
+    "gender": "Men"
+  },
+  {
+    "product_id": 6,
+    "name": "Black Ankle-Length Jeans",
+    "description": "Modern ankle-length black jeans with a tailored silhouette.",
+    "category": "Fashion",
+    "brand": "UrbanStyle",
+    "tags": [
+      "jeans",
+      "black jeans",
+      "ankle",
+      "denim"
+    ],
+    "color": "Black",
+    "quality": "Premium",
+    "performance": "Shape retention",
+    "occasion": "Work",
+    "gender": "Women"
+  },
+  {
+    "product_id": 7,
+    "name": "Men Grey Denim Jeans",
+    "description": "Grey denim jeans with reinforced seams and comfortable stretch.",
+    "category": "Fashion",
+    "brand": "DenimCo",
+    "tags": [
+      "jeans",
+      "grey jeans",
+      "denim",
+      "pants"
+    ],
+    "color": "Grey",
+    "quality": "Good",
+    "performance": "Durable comfort",
+    "occasion": "Casual",
+    "gender": "Men"
+  },
+  {
+    "product_id": 8,
+    "name": "Women Wide-Leg Jeans",
+    "description": "Wide-leg jeans with a soft premium feel and relaxed drape.",
+    "category": "Fashion",
+    "brand": "UrbanStyle",
+    "tags": [
+      "jeans",
+      "wide leg",
+      "women jeans",
+      "denim"
+    ],
+    "color": "Off White",
+    "quality": "Premium",
+    "performance": "Comfort drape",
+    "occasion": "Party",
+    "gender": "Women"
+  },
+  {
+    "product_id": 9,
+    "name": "Birthday Jewellery Gift Box",
+    "description": "Elegant jewellery gift set presented in premium birthday packaging.",
+    "category": "Gifts",
+    "brand": "Aurelle",
+    "tags": [
+      "birthday gift",
+      "girlfriend",
+      "jewellery",
+      "gift"
+    ],
+    "color": "Rose Gold",
+    "quality": "Premium",
+    "performance": "Ready-to-gift presentation",
+    "occasion": "Birthday",
+    "gender": "Women"
+  },
+  {
+    "product_id": 10,
+    "name": "Luxury Skincare Gift Hamper",
+    "description": "A curated skincare hamper suitable for birthdays and celebrations.",
+    "category": "Gifts",
+    "brand": "Giftora",
+    "tags": [
+      "gift",
+      "birthday",
+      "skincare",
+      "girlfriend"
+    ],
+    "color": "Pink",
+    "quality": "Premium",
+    "performance": "Complete skincare set",
+    "occasion": "Birthday",
+    "gender": "Women"
+  },
+  {
+    "product_id": 11,
+    "name": "Designer Handbag",
+    "description": "A stylish everyday handbag with organised compartments.",
+    "category": "Gifts",
+    "brand": "Aurelle",
+    "tags": [
+      "handbag",
+      "gift",
+      "girlfriend",
+      "birthday"
+    ],
+    "color": "Wine",
+    "quality": "Premium",
+    "performance": "Organised storage",
+    "occasion": "Birthday",
+    "gender": "Women"
+  },
+  {
+    "product_id": 12,
+    "name": "Perfume Gift Set",
+    "description": "A refined perfume gift set in celebratory packaging.",
+    "category": "Gifts",
+    "brand": "Giftora",
+    "tags": [
+      "perfume",
+      "gift",
+      "birthday",
+      "girlfriend"
+    ],
+    "color": "Gold",
+    "quality": "Premium",
+    "performance": "Long-lasting fragrance",
+    "occasion": "Birthday",
+    "gender": "Women"
+  },
+  {
+    "product_id": 13,
+    "name": "Personalised Memory Journal",
+    "description": "A customisable memory journal for a thoughtful birthday gift.",
+    "category": "Gifts",
+    "brand": "Giftora",
+    "tags": [
+      "personalised",
+      "journal",
+      "gift",
+      "birthday"
+    ],
+    "color": "Blue",
+    "quality": "Good",
+    "performance": "Customisable pages",
+    "occasion": "Birthday",
+    "gender": "Unisex"
+  },
+  {
+    "product_id": 14,
+    "name": "Rose Gift Bouquet Box",
+    "description": "Preserved rose bouquet presented in an elegant keepsake box.",
+    "category": "Gifts",
+    "brand": "Aurelle",
+    "tags": [
+      "flowers",
+      "gift",
+      "girlfriend",
+      "birthday"
+    ],
+    "color": "Red",
+    "quality": "Premium",
+    "performance": "Long-lasting display",
+    "occasion": "Birthday",
+    "gender": "Women"
+  },
+  {
+    "product_id": 15,
+    "name": "Spa Wellness Gift Set",
+    "description": "A relaxing self-care gift set with bath and spa essentials.",
+    "category": "Gifts",
+    "brand": "Giftora",
+    "tags": [
+      "spa",
+      "wellness",
+      "gift",
+      "girlfriend"
+    ],
+    "color": "Lavender",
+    "quality": "Premium",
+    "performance": "Relaxation essentials",
+    "occasion": "Birthday",
+    "gender": "Women"
+  },
+  {
+    "product_id": 16,
+    "name": "Personalised Desk Organiser",
+    "description": "A personalised desk organiser for practical gifting.",
+    "category": "Gifts",
+    "brand": "Giftora",
+    "tags": [
+      "personalised",
+      "desk",
+      "gift",
+      "birthday"
+    ],
+    "color": "Brown",
+    "quality": "Good",
+    "performance": "Desk organisation",
+    "occasion": "Birthday",
+    "gender": "Unisex"
+  },
+  {
+    "product_id": 17,
+    "name": "Tech Nova Work Laptop",
+    "description": "High-performance laptop for personal work, coding, and everyday productivity.",
+    "category": "Laptops",
+    "brand": "TechNova",
+    "tags": [
+      "laptop",
+      "computer",
+      "work",
+      "performance"
+    ],
+    "color": "Silver",
+    "quality": "Premium",
+    "performance": "Optimal",
+    "occasion": "Personal work",
+    "gender": "Unisex"
+  },
+  {
+    "product_id": 18,
+    "name": "UrbanEdge Lightweight Laptop",
+    "description": "Lightweight productivity laptop with balanced performance and battery life.",
+    "category": "Laptops",
+    "brand": "UrbanStyle",
+    "tags": [
+      "laptop",
+      "computer",
+      "lightweight",
+      "work"
+    ],
+    "color": "Silver",
+    "quality": "Good",
+    "performance": "High",
+    "occasion": "Personal work",
+    "gender": "Unisex"
+  },
+  {
+    "product_id": 19,
+    "name": "TechNova Gaming Laptop",
+    "description": "Gaming and creative laptop designed for demanding applications.",
+    "category": "Laptops",
+    "brand": "TechNova",
+    "tags": [
+      "laptop",
+      "gaming",
+      "computer",
+      "performance"
+    ],
+    "color": "Black",
+    "quality": "Premium",
+    "performance": "High",
+    "occasion": "Gaming and work",
+    "gender": "Unisex"
+  },
+  {
+    "product_id": 20,
+    "name": "ProBook 14 Laptop",
+    "description": "Compact 14-inch laptop for regular office and personal work.",
+    "category": "Laptops",
+    "brand": "DenimCo",
+    "tags": [
+      "laptop",
+      "office",
+      "computer",
+      "work"
+    ],
+    "color": "Grey",
+    "quality": "Good",
+    "performance": "Optimal",
+    "occasion": "Personal work",
+    "gender": "Unisex"
+  },
+  {
+    "product_id": 21,
+    "name": "Creator Laptop 16",
+    "description": "Large-screen laptop for development, editing, and creative work.",
+    "category": "Laptops",
+    "brand": "TechNova",
+    "tags": [
+      "laptop",
+      "creator",
+      "computer",
+      "performance"
+    ],
+    "color": "Black",
+    "quality": "Premium",
+    "performance": "Optimal",
+    "occasion": "Professional work",
+    "gender": "Unisex"
+  },
+  {
+    "product_id": 22,
+    "name": "Portable Student Laptop",
+    "description": "Affordable portable laptop for study and everyday tasks.",
+    "category": "Laptops",
+    "brand": "UrbanStyle",
+    "tags": [
+      "laptop",
+      "student",
+      "computer",
+      "portable"
+    ],
+    "color": "Blue",
+    "quality": "Good",
+    "performance": "Balanced",
+    "occasion": "Study",
+    "gender": "Unisex"
+  },
+  {
+    "product_id": 23,
+    "name": "UltraSlim Business Laptop",
+    "description": "Ultra-slim laptop focused on efficient business and personal work.",
+    "category": "Laptops",
+    "brand": "TechNova",
+    "tags": [
+      "laptop",
+      "business",
+      "computer",
+      "slim"
+    ],
+    "color": "Silver",
+    "quality": "Premium",
+    "performance": "Optimal",
+    "occasion": "Professional work",
+    "gender": "Unisex"
+  },
+  {
+    "product_id": 24,
+    "name": "Everyday Notebook Laptop",
+    "description": "Reliable notebook laptop for browsing, documents, and calls.",
+    "category": "Laptops",
+    "brand": "UrbanStyle",
+    "tags": [
+      "laptop",
+      "notebook",
+      "computer",
+      "everyday"
+    ],
+    "color": "Charcoal",
+    "quality": "Good",
+    "performance": "Reliable",
+    "occasion": "Personal work",
+    "gender": "Unisex"
+  },
+  {
+    "product_id": 25,
+    "name": "Performance Laptop 15",
+    "description": "Fast 15-inch laptop for regular personal and professional workloads.",
+    "category": "Laptops",
+    "brand": "TechNova",
+    "tags": [
+      "laptop",
+      "performance",
+      "computer",
+      "work"
+    ],
+    "color": "Silver",
+    "quality": "Premium",
+    "performance": "Optimal",
+    "occasion": "Personal work",
+    "gender": "Unisex"
+  },
+  {
+    "product_id": 26,
+    "name": "Compact Travel Laptop",
+    "description": "Compact laptop with strong mobility for work and travel.",
+    "category": "Laptops",
+    "brand": "UrbanStyle",
+    "tags": [
+      "laptop",
+      "travel",
+      "computer",
+      "portable"
+    ],
+    "color": "Black",
+    "quality": "Good",
+    "performance": "High",
+    "occasion": "Travel and work",
+    "gender": "Unisex"
+  },
+  {
+    "product_id": 27,
+    "name": "Performance Running Shoes",
+    "description": "Lightweight running shoes with cushioned support.",
+    "category": "Sports",
+    "brand": "PeakFit",
+    "tags": [
+      "running shoes",
+      "sports shoes",
+      "running",
+      "footwear"
+    ],
+    "color": "Black",
+    "quality": "Premium",
+    "performance": "High performance",
+    "occasion": "Sports",
+    "gender": "Unisex"
+  },
+  {
+    "product_id": 28,
+    "name": "Premium Yoga Mat",
+    "description": "Non-slip yoga mat with supportive cushioning.",
+    "category": "Sports",
+    "brand": "PeakFit",
+    "tags": [
+      "yoga",
+      "fitness",
+      "sports",
+      "mat"
+    ],
+    "color": "Purple",
+    "quality": "Premium",
+    "performance": "Non-slip",
+    "occasion": "Fitness",
+    "gender": "Unisex"
+  },
+  {
+    "product_id": 29,
+    "name": "Air Fryer Deluxe",
+    "description": "Compact air fryer for quick everyday meals.",
+    "category": "Home Appliances",
+    "brand": "HomeEase",
+    "tags": [
+      "air fryer",
+      "kitchen",
+      "appliance",
+      "cooking"
+    ],
+    "color": "Black",
+    "quality": "Good",
+    "performance": "Quick cooking",
+    "occasion": "Daily use",
+    "gender": "Unisex"
+  },
+  {
+    "product_id": 30,
+    "name": "Automatic Coffee Maker",
+    "description": "Automatic coffee maker with simple one-touch controls.",
+    "category": "Home Appliances",
+    "brand": "HomeEase",
+    "tags": [
+      "coffee maker",
+      "kitchen",
+      "appliance",
+      "coffee"
+    ],
+    "color": "Silver",
+    "quality": "Premium",
+    "performance": "Automatic brewing",
+    "occasion": "Daily use",
+    "gender": "Unisex"
+  }
+]

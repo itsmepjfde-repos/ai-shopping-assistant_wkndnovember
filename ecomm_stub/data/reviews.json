@@ -1,0 +1,1682 @@
+[
+  {
+    "product_id": 1,
+    "average_rating": 4.0,
+    "reviews": [
+      {
+        "reviewer_name": "Customer 1",
+        "rating": 5,
+        "review_text": "Excellent quality and it works exactly as described."
+      },
+      {
+        "reviewer_name": "Customer 2",
+        "rating": 5,
+        "review_text": "A great purchase; the build feels solid and reliable."
+      },
+      {
+        "reviewer_name": "Customer 3",
+        "rating": 5,
+        "review_text": "Very impressed with the performance and value."
+      },
+      {
+        "reviewer_name": "Customer 4",
+        "rating": 5,
+        "review_text": "Excellent quality and it works exactly as described."
+      },
+      {
+        "reviewer_name": "Customer 5",
+        "rating": 4,
+        "review_text": "Excellent quality and it works exactly as described."
+      },
+      {
+        "reviewer_name": "Customer 6",
+        "rating": 4,
+        "review_text": "A great purchase; the build feels solid and reliable."
+      },
+      {
+        "reviewer_name": "Customer 7",
+        "rating": 4,
+        "review_text": "Very impressed with the performance and value."
+      },
+      {
+        "reviewer_name": "Customer 8",
+        "rating": 4,
+        "review_text": "Excellent quality and it works exactly as described."
+      },
+      {
+        "reviewer_name": "Customer 9",
+        "rating": 3,
+        "review_text": "Decent product overall, though setup took some patience."
+      },
+      {
+        "reviewer_name": "Customer 10",
+        "rating": 3,
+        "review_text": "Good for the price, but there is room for improvement."
+      }
+    ]
+  },
+  {
+    "product_id": 2,
+    "average_rating": 4.5,
+    "reviews": [
+      {
+        "reviewer_name": "Customer 1",
+        "rating": 5,
+        "review_text": "Excellent quality and it works exactly as described."
+      },
+      {
+        "reviewer_name": "Customer 2",
+        "rating": 5,
+        "review_text": "A great purchase; the build feels solid and reliable."
+      },
+      {
+        "reviewer_name": "Customer 3",
+        "rating": 5,
+        "review_text": "Very impressed with the performance and value."
+      },
+      {
+        "reviewer_name": "Customer 4",
+        "rating": 5,
+        "review_text": "Excellent quality and it works exactly as described."
+      },
+      {
+        "reviewer_name": "Customer 5",
+        "rating": 4,
+        "review_text": "Excellent quality and it works exactly as described."
+      },
+      {
+        "reviewer_name": "Customer 6",
+        "rating": 4,
+        "review_text": "A great purchase; the build feels solid and reliable."
+      },
+      {
+        "reviewer_name": "Customer 7",
+        "rating": 4,
+        "review_text": "Very impressed with the performance and value."
+      },
+      {
+        "reviewer_name": "Customer 8",
+        "rating": 4,
+        "review_text": "Excellent quality and it works exactly as described."
+      },
+      {
+        "reviewer_name": "Customer 9",
+        "rating": 3,
+        "review_text": "Decent product overall, though setup took some patience."
+      },
+      {
+        "reviewer_name": "Customer 10",
+        "rating": 3,
+        "review_text": "Good for the price, but there is room for improvement."
+      }
+    ]
+  },
+  {
+    "product_id": 3,
+    "average_rating": 4.0,
+    "reviews": [
+      {
+        "reviewer_name": "Customer 1",
+        "rating": 5,
+        "review_text": "Excellent quality and it works exactly as described."
+      },
+      {
+        "reviewer_name": "Customer 2",
+        "rating": 5,
+        "review_text": "A great purchase; the build feels solid and reliable."
+      },
+      {
+        "reviewer_name": "Customer 3",
+        "rating": 5,
+        "review_text": "Very impressed with the performance and value."
+      },
+      {
+        "reviewer_name": "Customer 4",
+        "rating": 5,
+        "review_text": "Excellent quality and it works exactly as described."
+      },
+      {
+        "reviewer_name": "Customer 5",
+        "rating": 4,
+        "review_text": "Excellent quality and it works exactly as described."
+      },
+      {
+        "reviewer_name": "Customer 6",
+        "rating": 4,
+        "review_text": "A great purchase; the build feels solid and reliable."
+      },
+      {
+        "reviewer_name": "Customer 7",
+        "rating": 4,
+        "review_text": "Very impressed with the performance and value."
+      },
+      {
+        "reviewer_name": "Customer 8",
+        "rating": 4,
+        "review_text": "Excellent quality and it works exactly as described."
+      },
+      {
+        "reviewer_name": "Customer 9",
+        "rating": 3,
+        "review_text": "Decent product overall, though setup took some patience."
+      },
+      {
+        "reviewer_name": "Customer 10",
+        "rating": 3,
+        "review_text": "Good for the price, but there is room for improvement."
+      }
+    ]
+  },
+  {
+    "product_id": 4,
+    "average_rating": 4.0,
+    "reviews": [
+      {
+        "reviewer_name": "Customer 1",
+        "rating": 5,
+        "review_text": "Excellent quality and it works exactly as described."
+      },
+      {
+        "reviewer_name": "Customer 2",
+        "rating": 5,
+        "review_text": "A great purchase; the build feels solid and reliable."
+      },
+      {
+        "reviewer_name": "Customer 3",
+        "rating": 5,
+        "review_text": "Very impressed with the performance and value."
+      },
+      {
+        "reviewer_name": "Customer 4",
+        "rating": 5,
+        "review_text": "Excellent quality and it works exactly as described."
+      },
+      {
+        "reviewer_name": "Customer 5",
+        "rating": 4,
+        "review_text": "Excellent quality and it works exactly as described."
+      },
+      {
+        "reviewer_name": "Customer 6",
+        "rating": 4,
+        "review_text": "A great purchase; the build feels solid and reliable."
+      },
+      {
+        "reviewer_name": "Customer 7",
+        "rating": 4,
+        "review_text": "Very impressed with the performance and value."
+      },
+      {
+        "reviewer_name": "Customer 8",
+        "rating": 4,
+        "review_text": "Excellent quality and it works exactly as described."
+      },
+      {
+        "reviewer_name": "Customer 9",
+        "rating": 3,
+        "review_text": "Decent product overall, though setup took some patience."
+      },
+      {
+        "reviewer_name": "Customer 10",
+        "rating": 3,
+        "review_text": "Good for the price, but there is room for improvement."
+      }
+    ]
+  },
+  {
+    "product_id": 5,
+    "average_rating": 4.0,
+    "reviews": [
+      {
+        "reviewer_name": "Customer 1",
+        "rating": 5,
+        "review_text": "Excellent quality and it works exactly as described."
+      },
+      {
+        "reviewer_name": "Customer 2",
+        "rating": 5,
+        "review_text": "A great purchase; the build feels solid and reliable."
+      },
+      {
+        "reviewer_name": "Customer 3",
+        "rating": 5,
+        "review_text": "Very impressed with the performance and value."
+      },
+      {
+        "reviewer_name": "Customer 4",
+        "rating": 5,
+        "review_text": "Excellent quality and it works exactly as described."
+      },
+      {
+        "reviewer_name": "Customer 5",
+        "rating": 4,
+        "review_text": "Excellent quality and it works exactly as described."
+      },
+      {
+        "reviewer_name": "Customer 6",
+        "rating": 4,
+        "review_text": "A great purchase; the build feels solid and reliable."
+      },
+      {
+        "reviewer_name": "Customer 7",
+        "rating": 4,
+        "review_text": "Very impressed with the performance and value."
+      },
+      {
+        "reviewer_name": "Customer 8",
+        "rating": 4,
+        "review_text": "Excellent quality and it works exactly as described."
+      },
+      {
+        "reviewer_name": "Customer 9",
+        "rating": 3,
+        "review_text": "Decent product overall, though setup took some patience."
+      },
+      {
+        "reviewer_name": "Customer 10",
+        "rating": 3,
+        "review_text": "Good for the price, but there is room for improvement."
+      }
+    ]
+  },
+  {
+    "product_id": 6,
+    "average_rating": 4.0,
+    "reviews": [
+      {
+        "reviewer_name": "Customer 1",
+        "rating": 5,
+        "review_text": "Excellent quality and it works exactly as described."
+      },
+      {
+        "reviewer_name": "Customer 2",
+        "rating": 5,
+        "review_text": "A great purchase; the build feels solid and reliable."
+      },
+      {
+        "reviewer_name": "Customer 3",
+        "rating": 5,
+        "review_text": "Very impressed with the performance and value."
+      },
+      {
+        "reviewer_name": "Customer 4",
+        "rating": 5,
+        "review_text": "Excellent quality and it works exactly as described."
+      },
+      {
+        "reviewer_name": "Customer 5",
+        "rating": 4,
+        "review_text": "Excellent quality and it works exactly as described."
+      },
+      {
+        "reviewer_name": "Customer 6",
+        "rating": 4,
+        "review_text": "A great purchase; the build feels solid and reliable."
+      },
+      {
+        "reviewer_name": "Customer 7",
+        "rating": 4,
+        "review_text": "Very impressed with the performance and value."
+      },
+      {
+        "reviewer_name": "Customer 8",
+        "rating": 4,
+        "review_text": "Excellent quality and it works exactly as described."
+      },
+      {
+        "reviewer_name": "Customer 9",
+        "rating": 3,
+        "review_text": "Decent product overall, though setup took some patience."
+      },
+      {
+        "reviewer_name": "Customer 10",
+        "rating": 3,
+        "review_text": "Good for the price, but there is room for improvement."
+      }
+    ]
+  },
+  {
+    "product_id": 7,
+    "average_rating": 4.0,
+    "reviews": [
+      {
+        "reviewer_name": "Customer 1",
+        "rating": 5,
+        "review_text": "Excellent quality and it works exactly as described."
+      },
+      {
+        "reviewer_name": "Customer 2",
+        "rating": 5,
+        "review_text": "A great purchase; the build feels solid and reliable."
+      },
+      {
+        "reviewer_name": "Customer 3",
+        "rating": 5,
+        "review_text": "Very impressed with the performance and value."
+      },
+      {
+        "reviewer_name": "Customer 4",
+        "rating": 5,
+        "review_text": "Excellent quality and it works exactly as described."
+      },
+      {
+        "reviewer_name": "Customer 5",
+        "rating": 4,
+        "review_text": "Excellent quality and it works exactly as described."
+      },
+      {
+        "reviewer_name": "Customer 6",
+        "rating": 4,
+        "review_text": "A great purchase; the build feels solid and reliable."
+      },
+      {
+        "reviewer_name": "Customer 7",
+        "rating": 4,
+        "review_text": "Very impressed with the performance and value."
+      },
+      {
+        "reviewer_name": "Customer 8",
+        "rating": 4,
+        "review_text": "Excellent quality and it works exactly as described."
+      },
+      {
+        "reviewer_name": "Customer 9",
+        "rating": 3,
+        "review_text": "Decent product overall, though setup took some patience."
+      },
+      {
+        "reviewer_name": "Customer 10",
+        "rating": 3,
+        "review_text": "Good for the price, but there is room for improvement."
+      }
+    ]
+  },
+  {
+    "product_id": 8,
+    "average_rating": 4.0,
+    "reviews": [
+      {
+        "reviewer_name": "Customer 1",
+        "rating": 5,
+        "review_text": "Excellent quality and it works exactly as described."
+      },
+      {
+        "reviewer_name": "Customer 2",
+        "rating": 5,
+        "review_text": "A great purchase; the build feels solid and reliable."
+      },
+      {
+        "reviewer_name": "Customer 3",
+        "rating": 5,
+        "review_text": "Very impressed with the performance and value."
+      },
+      {
+        "reviewer_name": "Customer 4",
+        "rating": 5,
+        "review_text": "Excellent quality and it works exactly as described."
+      },
+      {
+        "reviewer_name": "Customer 5",
+        "rating": 4,
+        "review_text": "Excellent quality and it works exactly as described."
+      },
+      {
+        "reviewer_name": "Customer 6",
+        "rating": 4,
+        "review_text": "A great purchase; the build feels solid and reliable."
+      },
+      {
+        "reviewer_name": "Customer 7",
+        "rating": 4,
+        "review_text": "Very impressed with the performance and value."
+      },
+      {
+        "reviewer_name": "Customer 8",
+        "rating": 4,
+        "review_text": "Excellent quality and it works exactly as described."
+      },
+      {
+        "reviewer_name": "Customer 9",
+        "rating": 3,
+        "review_text": "Decent product overall, though setup took some patience."
+      },
+      {
+        "reviewer_name": "Customer 10",
+        "rating": 3,
+        "review_text": "Good for the price, but there is room for improvement."
+      }
+    ]
+  },
+  {
+    "product_id": 9,
+    "average_rating": 4.0,
+    "reviews": [
+      {
+        "reviewer_name": "Customer 1",
+        "rating": 5,
+        "review_text": "Excellent quality and it works exactly as described."
+      },
+      {
+        "reviewer_name": "Customer 2",
+        "rating": 5,
+        "review_text": "A great purchase; the build feels solid and reliable."
+      },
+      {
+        "reviewer_name": "Customer 3",
+        "rating": 5,
+        "review_text": "Very impressed with the performance and value."
+      },
+      {
+        "reviewer_name": "Customer 4",
+        "rating": 5,
+        "review_text": "Excellent quality and it works exactly as described."
+      },
+      {
+        "reviewer_name": "Customer 5",
+        "rating": 4,
+        "review_text": "Excellent quality and it works exactly as described."
+      },
+      {
+        "reviewer_name": "Customer 6",
+        "rating": 4,
+        "review_text": "A great purchase; the build feels solid and reliable."
+      },
+      {
+        "reviewer_name": "Customer 7",
+        "rating": 4,
+        "review_text": "Very impressed with the performance and value."
+      },
+      {
+        "reviewer_name": "Customer 8",
+        "rating": 4,
+        "review_text": "Excellent quality and it works exactly as described."
+      },
+      {
+        "reviewer_name": "Customer 9",
+        "rating": 3,
+        "review_text": "Decent product overall, though setup took some patience."
+      },
+      {
+        "reviewer_name": "Customer 10",
+        "rating": 3,
+        "review_text": "Good for the price, but there is room for improvement."
+      }
+    ]
+  },
+  {
+    "product_id": 10,
+    "average_rating": 4.0,
+    "reviews": [
+      {
+        "reviewer_name": "Customer 1",
+        "rating": 5,
+        "review_text": "Excellent quality and it works exactly as described."
+      },
+      {
+        "reviewer_name": "Customer 2",
+        "rating": 5,
+        "review_text": "A great purchase; the build feels solid and reliable."
+      },
+      {
+        "reviewer_name": "Customer 3",
+        "rating": 5,
+        "review_text": "Very impressed with the performance and value."
+      },
+      {
+        "reviewer_name": "Customer 4",
+        "rating": 5,
+        "review_text": "Excellent quality and it works exactly as described."
+      },
+      {
+        "reviewer_name": "Customer 5",
+        "rating": 4,
+        "review_text": "Excellent quality and it works exactly as described."
+      },
+      {
+        "reviewer_name": "Customer 6",
+        "rating": 4,
+        "review_text": "A great purchase; the build feels solid and reliable."
+      },
+      {
+        "reviewer_name": "Customer 7",
+        "rating": 4,
+        "review_text": "Very impressed with the performance and value."
+      },
+      {
+        "reviewer_name": "Customer 8",
+        "rating": 4,
+        "review_text": "Excellent quality and it works exactly as described."
+      },
+      {
+        "reviewer_name": "Customer 9",
+        "rating": 3,
+        "review_text": "Decent product overall, though setup took some patience."
+      },
+      {
+        "reviewer_name": "Customer 10",
+        "rating": 3,
+        "review_text": "Good for the price, but there is room for improvement."
+      }
+    ]
+  },
+  {
+    "product_id": 11,
+    "average_rating": 4.0,
+    "reviews": [
+      {
+        "reviewer_name": "Customer 1",
+        "rating": 5,
+        "review_text": "Excellent quality and it works exactly as described."
+      },
+      {
+        "reviewer_name": "Customer 2",
+        "rating": 5,
+        "review_text": "A great purchase; the build feels solid and reliable."
+      },
+      {
+        "reviewer_name": "Customer 3",
+        "rating": 5,
+        "review_text": "Very impressed with the performance and value."
+      },
+      {
+        "reviewer_name": "Customer 4",
+        "rating": 5,
+        "review_text": "Excellent quality and it works exactly as described."
+      },
+      {
+        "reviewer_name": "Customer 5",
+        "rating": 4,
+        "review_text": "Excellent quality and it works exactly as described."
+      },
+      {
+        "reviewer_name": "Customer 6",
+        "rating": 4,
+        "review_text": "A great purchase; the build feels solid and reliable."
+      },
+      {
+        "reviewer_name": "Customer 7",
+        "rating": 4,
+        "review_text": "Very impressed with the performance and value."
+      },
+      {
+        "reviewer_name": "Customer 8",
+        "rating": 4,
+        "review_text": "Excellent quality and it works exactly as described."
+      },
+      {
+        "reviewer_name": "Customer 9",
+        "rating": 3,
+        "review_text": "Decent product overall, though setup took some patience."
+      },
+      {
+        "reviewer_name": "Customer 10",
+        "rating": 3,
+        "review_text": "Good for the price, but there is room for improvement."
+      }
+    ]
+  },
+  {
+    "product_id": 12,
+    "average_rating": 4.0,
+    "reviews": [
+      {
+        "reviewer_name": "Customer 1",
+        "rating": 5,
+        "review_text": "Excellent quality and it works exactly as described."
+      },
+      {
+        "reviewer_name": "Customer 2",
+        "rating": 5,
+        "review_text": "A great purchase; the build feels solid and reliable."
+      },
+      {
+        "reviewer_name": "Customer 3",
+        "rating": 5,
+        "review_text": "Very impressed with the performance and value."
+      },
+      {
+        "reviewer_name": "Customer 4",
+        "rating": 5,
+        "review_text": "Excellent quality and it works exactly as described."
+      },
+      {
+        "reviewer_name": "Customer 5",
+        "rating": 4,
+        "review_text": "Excellent quality and it works exactly as described."
+      },
+      {
+        "reviewer_name": "Customer 6",
+        "rating": 4,
+        "review_text": "A great purchase; the build feels solid and reliable."
+      },
+      {
+        "reviewer_name": "Customer 7",
+        "rating": 4,
+        "review_text": "Very impressed with the performance and value."
+      },
+      {
+        "reviewer_name": "Customer 8",
+        "rating": 4,
+        "review_text": "Excellent quality and it works exactly as described."
+      },
+      {
+        "reviewer_name": "Customer 9",
+        "rating": 3,
+        "review_text": "Decent product overall, though setup took some patience."
+      },
+      {
+        "reviewer_name": "Customer 10",
+        "rating": 3,
+        "review_text": "Good for the price, but there is room for improvement."
+      }
+    ]
+  },
+  {
+    "product_id": 13,
+    "average_rating": 4.0,
+    "reviews": [
+      {
+        "reviewer_name": "Customer 1",
+        "rating": 5,
+        "review_text": "Excellent quality and it works exactly as described."
+      },
+      {
+        "reviewer_name": "Customer 2",
+        "rating": 5,
+        "review_text": "A great purchase; the build feels solid and reliable."
+      },
+      {
+        "reviewer_name": "Customer 3",
+        "rating": 5,
+        "review_text": "Very impressed with the performance and value."
+      },
+      {
+        "reviewer_name": "Customer 4",
+        "rating": 5,
+        "review_text": "Excellent quality and it works exactly as described."
+      },
+      {
+        "reviewer_name": "Customer 5",
+        "rating": 4,
+        "review_text": "Excellent quality and it works exactly as described."
+      },
+      {
+        "reviewer_name": "Customer 6",
+        "rating": 4,
+        "review_text": "A great purchase; the build feels solid and reliable."
+      },
+      {
+        "reviewer_name": "Customer 7",
+        "rating": 4,
+        "review_text": "Very impressed with the performance and value."
+      },
+      {
+        "reviewer_name": "Customer 8",
+        "rating": 4,
+        "review_text": "Excellent quality and it works exactly as described."
+      },
+      {
+        "reviewer_name": "Customer 9",
+        "rating": 3,
+        "review_text": "Decent product overall, though setup took some patience."
+      },
+      {
+        "reviewer_name": "Customer 10",
+        "rating": 3,
+        "review_text": "Good for the price, but there is room for improvement."
+      }
+    ]
+  },
+  {
+    "product_id": 14,
+    "average_rating": 4.0,
+    "reviews": [
+      {
+        "reviewer_name": "Customer 1",
+        "rating": 5,
+        "review_text": "Excellent quality and it works exactly as described."
+      },
+      {
+        "reviewer_name": "Customer 2",
+        "rating": 5,
+        "review_text": "A great purchase; the build feels solid and reliable."
+      },
+      {
+        "reviewer_name": "Customer 3",
+        "rating": 5,
+        "review_text": "Very impressed with the performance and value."
+      },
+      {
+        "reviewer_name": "Customer 4",
+        "rating": 5,
+        "review_text": "Excellent quality and it works exactly as described."
+      },
+      {
+        "reviewer_name": "Customer 5",
+        "rating": 4,
+        "review_text": "Excellent quality and it works exactly as described."
+      },
+      {
+        "reviewer_name": "Customer 6",
+        "rating": 4,
+        "review_text": "A great purchase; the build feels solid and reliable."
+      },
+      {
+        "reviewer_name": "Customer 7",
+        "rating": 4,
+        "review_text": "Very impressed with the performance and value."
+      },
+      {
+        "reviewer_name": "Customer 8",
+        "rating": 4,
+        "review_text": "Excellent quality and it works exactly as described."
+      },
+      {
+        "reviewer_name": "Customer 9",
+        "rating": 3,
+        "review_text": "Decent product overall, though setup took some patience."
+      },
+      {
+        "reviewer_name": "Customer 10",
+        "rating": 3,
+        "review_text": "Good for the price, but there is room for improvement."
+      }
+    ]
+  },
+  {
+    "product_id": 15,
+    "average_rating": 4.0,
+    "reviews": [
+      {
+        "reviewer_name": "Customer 1",
+        "rating": 5,
+        "review_text": "Excellent quality and it works exactly as described."
+      },
+      {
+        "reviewer_name": "Customer 2",
+        "rating": 5,
+        "review_text": "A great purchase; the build feels solid and reliable."
+      },
+      {
+        "reviewer_name": "Customer 3",
+        "rating": 5,
+        "review_text": "Very impressed with the performance and value."
+      },
+      {
+        "reviewer_name": "Customer 4",
+        "rating": 5,
+        "review_text": "Excellent quality and it works exactly as described."
+      },
+      {
+        "reviewer_name": "Customer 5",
+        "rating": 4,
+        "review_text": "Excellent quality and it works exactly as described."
+      },
+      {
+        "reviewer_name": "Customer 6",
+        "rating": 4,
+        "review_text": "A great purchase; the build feels solid and reliable."
+      },
+      {
+        "reviewer_name": "Customer 7",
+        "rating": 4,
+        "review_text": "Very impressed with the performance and value."
+      },
+      {
+        "reviewer_name": "Customer 8",
+        "rating": 4,
+        "review_text": "Excellent quality and it works exactly as described."
+      },
+      {
+        "reviewer_name": "Customer 9",
+        "rating": 3,
+        "review_text": "Decent product overall, though setup took some patience."
+      },
+      {
+        "reviewer_name": "Customer 10",
+        "rating": 3,
+        "review_text": "Good for the price, but there is room for improvement."
+      }
+    ]
+  },
+  {
+    "product_id": 16,
+    "average_rating": 4.0,
+    "reviews": [
+      {
+        "reviewer_name": "Customer 1",
+        "rating": 5,
+        "review_text": "Excellent quality and it works exactly as described."
+      },
+      {
+        "reviewer_name": "Customer 2",
+        "rating": 5,
+        "review_text": "A great purchase; the build feels solid and reliable."
+      },
+      {
+        "reviewer_name": "Customer 3",
+        "rating": 5,
+        "review_text": "Very impressed with the performance and value."
+      },
+      {
+        "reviewer_name": "Customer 4",
+        "rating": 5,
+        "review_text": "Excellent quality and it works exactly as described."
+      },
+      {
+        "reviewer_name": "Customer 5",
+        "rating": 4,
+        "review_text": "Excellent quality and it works exactly as described."
+      },
+      {
+        "reviewer_name": "Customer 6",
+        "rating": 4,
+        "review_text": "A great purchase; the build feels solid and reliable."
+      },
+      {
+        "reviewer_name": "Customer 7",
+        "rating": 4,
+        "review_text": "Very impressed with the performance and value."
+      },
+      {
+        "reviewer_name": "Customer 8",
+        "rating": 4,
+        "review_text": "Excellent quality and it works exactly as described."
+      },
+      {
+        "reviewer_name": "Customer 9",
+        "rating": 3,
+        "review_text": "Decent product overall, though setup took some patience."
+      },
+      {
+        "reviewer_name": "Customer 10",
+        "rating": 3,
+        "review_text": "Good for the price, but there is room for improvement."
+      }
+    ]
+  },
+  {
+    "product_id": 17,
+    "average_rating": 5.0,
+    "reviews": [
+      {
+        "reviewer_name": "Customer 1",
+        "rating": 5,
+        "review_text": "Excellent quality and it works exactly as described."
+      },
+      {
+        "reviewer_name": "Customer 2",
+        "rating": 5,
+        "review_text": "A great purchase; the build feels solid and reliable."
+      },
+      {
+        "reviewer_name": "Customer 3",
+        "rating": 5,
+        "review_text": "Very impressed with the performance and value."
+      },
+      {
+        "reviewer_name": "Customer 4",
+        "rating": 5,
+        "review_text": "Excellent quality and it works exactly as described."
+      },
+      {
+        "reviewer_name": "Customer 5",
+        "rating": 5,
+        "review_text": "Excellent quality and it works exactly as described."
+      },
+      {
+        "reviewer_name": "Customer 6",
+        "rating": 5,
+        "review_text": "A great purchase; the build feels solid and reliable."
+      },
+      {
+        "reviewer_name": "Customer 7",
+        "rating": 5,
+        "review_text": "Very impressed with the performance and value."
+      },
+      {
+        "reviewer_name": "Customer 8",
+        "rating": 5,
+        "review_text": "Excellent quality and it works exactly as described."
+      },
+      {
+        "reviewer_name": "Customer 9",
+        "rating": 5,
+        "review_text": "Excellent quality and it works exactly as described."
+      },
+      {
+        "reviewer_name": "Customer 10",
+        "rating": 5,
+        "review_text": "A great purchase; the build feels solid and reliable."
+      }
+    ]
+  },
+  {
+    "product_id": 18,
+    "average_rating": 5.0,
+    "reviews": [
+      {
+        "reviewer_name": "Customer 1",
+        "rating": 5,
+        "review_text": "Excellent quality and it works exactly as described."
+      },
+      {
+        "reviewer_name": "Customer 2",
+        "rating": 5,
+        "review_text": "A great purchase; the build feels solid and reliable."
+      },
+      {
+        "reviewer_name": "Customer 3",
+        "rating": 5,
+        "review_text": "Very impressed with the performance and value."
+      },
+      {
+        "reviewer_name": "Customer 4",
+        "rating": 5,
+        "review_text": "Excellent quality and it works exactly as described."
+      },
+      {
+        "reviewer_name": "Customer 5",
+        "rating": 5,
+        "review_text": "Excellent quality and it works exactly as described."
+      },
+      {
+        "reviewer_name": "Customer 6",
+        "rating": 5,
+        "review_text": "A great purchase; the build feels solid and reliable."
+      },
+      {
+        "reviewer_name": "Customer 7",
+        "rating": 5,
+        "review_text": "Very impressed with the performance and value."
+      },
+      {
+        "reviewer_name": "Customer 8",
+        "rating": 5,
+        "review_text": "Excellent quality and it works exactly as described."
+      },
+      {
+        "reviewer_name": "Customer 9",
+        "rating": 5,
+        "review_text": "Excellent quality and it works exactly as described."
+      },
+      {
+        "reviewer_name": "Customer 10",
+        "rating": 5,
+        "review_text": "A great purchase; the build feels solid and reliable."
+      }
+    ]
+  },
+  {
+    "product_id": 19,
+    "average_rating": 5.0,
+    "reviews": [
+      {
+        "reviewer_name": "Customer 1",
+        "rating": 5,
+        "review_text": "Excellent quality and it works exactly as described."
+      },
+      {
+        "reviewer_name": "Customer 2",
+        "rating": 5,
+        "review_text": "A great purchase; the build feels solid and reliable."
+      },
+      {
+        "reviewer_name": "Customer 3",
+        "rating": 5,
+        "review_text": "Very impressed with the performance and value."
+      },
+      {
+        "reviewer_name": "Customer 4",
+        "rating": 5,
+        "review_text": "Excellent quality and it works exactly as described."
+      },
+      {
+        "reviewer_name": "Customer 5",
+        "rating": 5,
+        "review_text": "Excellent quality and it works exactly as described."
+      },
+      {
+        "reviewer_name": "Customer 6",
+        "rating": 5,
+        "review_text": "A great purchase; the build feels solid and reliable."
+      },
+      {
+        "reviewer_name": "Customer 7",
+        "rating": 5,
+        "review_text": "Very impressed with the performance and value."
+      },
+      {
+        "reviewer_name": "Customer 8",
+        "rating": 5,
+        "review_text": "Excellent quality and it works exactly as described."
+      },
+      {
+        "reviewer_name": "Customer 9",
+        "rating": 5,
+        "review_text": "Excellent quality and it works exactly as described."
+      },
+      {
+        "reviewer_name": "Customer 10",
+        "rating": 5,
+        "review_text": "A great purchase; the build feels solid and reliable."
+      }
+    ]
+  },
+  {
+    "product_id": 20,
+    "average_rating": 5.0,
+    "reviews": [
+      {
+        "reviewer_name": "Customer 1",
+        "rating": 5,
+        "review_text": "Excellent quality and it works exactly as described."
+      },
+      {
+        "reviewer_name": "Customer 2",
+        "rating": 5,
+        "review_text": "A great purchase; the build feels solid and reliable."
+      },
+      {
+        "reviewer_name": "Customer 3",
+        "rating": 5,
+        "review_text": "Very impressed with the performance and value."
+      },
+      {
+        "reviewer_name": "Customer 4",
+        "rating": 5,
+        "review_text": "Excellent quality and it works exactly as described."
+      },
+      {
+        "reviewer_name": "Customer 5",
+        "rating": 5,
+        "review_text": "Excellent quality and it works exactly as described."
+      },
+      {
+        "reviewer_name": "Customer 6",
+        "rating": 5,
+        "review_text": "A great purchase; the build feels solid and reliable."
+      },
+      {
+        "reviewer_name": "Customer 7",
+        "rating": 5,
+        "review_text": "Very impressed with the performance and value."
+      },
+      {
+        "reviewer_name": "Customer 8",
+        "rating": 5,
+        "review_text": "Excellent quality and it works exactly as described."
+      },
+      {
+        "reviewer_name": "Customer 9",
+        "rating": 5,
+        "review_text": "Excellent quality and it works exactly as described."
+      },
+      {
+        "reviewer_name": "Customer 10",
+        "rating": 5,
+        "review_text": "A great purchase; the build feels solid and reliable."
+      }
+    ]
+  },
+  {
+    "product_id": 21,
+    "average_rating": 5.0,
+    "reviews": [
+      {
+        "reviewer_name": "Customer 1",
+        "rating": 5,
+        "review_text": "Excellent quality and it works exactly as described."
+      },
+      {
+        "reviewer_name": "Customer 2",
+        "rating": 5,
+        "review_text": "A great purchase; the build feels solid and reliable."
+      },
+      {
+        "reviewer_name": "Customer 3",
+        "rating": 5,
+        "review_text": "Very impressed with the performance and value."
+      },
+      {
+        "reviewer_name": "Customer 4",
+        "rating": 5,
+        "review_text": "Excellent quality and it works exactly as described."
+      },
+      {
+        "reviewer_name": "Customer 5",
+        "rating": 5,
+        "review_text": "Excellent quality and it works exactly as described."
+      },
+      {
+        "reviewer_name": "Customer 6",
+        "rating": 5,
+        "review_text": "A great purchase; the build feels solid and reliable."
+      },
+      {
+        "reviewer_name": "Customer 7",
+        "rating": 5,
+        "review_text": "Very impressed with the performance and value."
+      },
+      {
+        "reviewer_name": "Customer 8",
+        "rating": 5,
+        "review_text": "Excellent quality and it works exactly as described."
+      },
+      {
+        "reviewer_name": "Customer 9",
+        "rating": 5,
+        "review_text": "Excellent quality and it works exactly as described."
+      },
+      {
+        "reviewer_name": "Customer 10",
+        "rating": 5,
+        "review_text": "A great purchase; the build feels solid and reliable."
+      }
+    ]
+  },
+  {
+    "product_id": 22,
+    "average_rating": 5.0,
+    "reviews": [
+      {
+        "reviewer_name": "Customer 1",
+        "rating": 5,
+        "review_text": "Excellent quality and it works exactly as described."
+      },
+      {
+        "reviewer_name": "Customer 2",
+        "rating": 5,
+        "review_text": "A great purchase; the build feels solid and reliable."
+      },
+      {
+        "reviewer_name": "Customer 3",
+        "rating": 5,
+        "review_text": "Very impressed with the performance and value."
+      },
+      {
+        "reviewer_name": "Customer 4",
+        "rating": 5,
+        "review_text": "Excellent quality and it works exactly as described."
+      },
+      {
+        "reviewer_name": "Customer 5",
+        "rating": 5,
+        "review_text": "Excellent quality and it works exactly as described."
+      },
+      {
+        "reviewer_name": "Customer 6",
+        "rating": 5,
+        "review_text": "A great purchase; the build feels solid and reliable."
+      },
+      {
+        "reviewer_name": "Customer 7",
+        "rating": 5,
+        "review_text": "Very impressed with the performance and value."
+      },
+      {
+        "reviewer_name": "Customer 8",
+        "rating": 5,
+        "review_text": "Excellent quality and it works exactly as described."
+      },
+      {
+        "reviewer_name": "Customer 9",
+        "rating": 5,
+        "review_text": "Excellent quality and it works exactly as described."
+      },
+      {
+        "reviewer_name": "Customer 10",
+        "rating": 5,
+        "review_text": "A great purchase; the build feels solid and reliable."
+      }
+    ]
+  },
+  {
+    "product_id": 23,
+    "average_rating": 5.0,
+    "reviews": [
+      {
+        "reviewer_name": "Customer 1",
+        "rating": 5,
+        "review_text": "Excellent quality and it works exactly as described."
+      },
+      {
+        "reviewer_name": "Customer 2",
+        "rating": 5,
+        "review_text": "A great purchase; the build feels solid and reliable."
+      },
+      {
+        "reviewer_name": "Customer 3",
+        "rating": 5,
+        "review_text": "Very impressed with the performance and value."
+      },
+      {
+        "reviewer_name": "Customer 4",
+        "rating": 5,
+        "review_text": "Excellent quality and it works exactly as described."
+      },
+      {
+        "reviewer_name": "Customer 5",
+        "rating": 5,
+        "review_text": "Excellent quality and it works exactly as described."
+      },
+      {
+        "reviewer_name": "Customer 6",
+        "rating": 5,
+        "review_text": "A great purchase; the build feels solid and reliable."
+      },
+      {
+        "reviewer_name": "Customer 7",
+        "rating": 5,
+        "review_text": "Very impressed with the performance and value."
+      },
+      {
+        "reviewer_name": "Customer 8",
+        "rating": 5,
+        "review_text": "Excellent quality and it works exactly as described."
+      },
+      {
+        "reviewer_name": "Customer 9",
+        "rating": 5,
+        "review_text": "Excellent quality and it works exactly as described."
+      },
+      {
+        "reviewer_name": "Customer 10",
+        "rating": 5,
+        "review_text": "A great purchase; the build feels solid and reliable."
+      }
+    ]
+  },
+  {
+    "product_id": 24,
+    "average_rating": 5.0,
+    "reviews": [
+      {
+        "reviewer_name": "Customer 1",
+        "rating": 5,
+        "review_text": "Excellent quality and it works exactly as described."
+      },
+      {
+        "reviewer_name": "Customer 2",
+        "rating": 5,
+        "review_text": "A great purchase; the build feels solid and reliable."
+      },
+      {
+        "reviewer_name": "Customer 3",
+        "rating": 5,
+        "review_text": "Very impressed with the performance and value."
+      },
+      {
+        "reviewer_name": "Customer 4",
+        "rating": 5,
+        "review_text": "Excellent quality and it works exactly as described."
+      },
+      {
+        "reviewer_name": "Customer 5",
+        "rating": 5,
+        "review_text": "Excellent quality and it works exactly as described."
+      },
+      {
+        "reviewer_name": "Customer 6",
+        "rating": 5,
+        "review_text": "A great purchase; the build feels solid and reliable."
+      },
+      {
+        "reviewer_name": "Customer 7",
+        "rating": 5,
+        "review_text": "Very impressed with the performance and value."
+      },
+      {
+        "reviewer_name": "Customer 8",
+        "rating": 5,
+        "review_text": "Excellent quality and it works exactly as described."
+      },
+      {
+        "reviewer_name": "Customer 9",
+        "rating": 5,
+        "review_text": "Excellent quality and it works exactly as described."
+      },
+      {
+        "reviewer_name": "Customer 10",
+        "rating": 5,
+        "review_text": "A great purchase; the build feels solid and reliable."
+      }
+    ]
+  },
+  {
+    "product_id": 25,
+    "average_rating": 5.0,
+    "reviews": [
+      {
+        "reviewer_name": "Customer 1",
+        "rating": 5,
+        "review_text": "Excellent quality and it works exactly as described."
+      },
+      {
+        "reviewer_name": "Customer 2",
+        "rating": 5,
+        "review_text": "A great purchase; the build feels solid and reliable."
+      },
+      {
+        "reviewer_name": "Customer 3",
+        "rating": 5,
+        "review_text": "Very impressed with the performance and value."
+      },
+      {
+        "reviewer_name": "Customer 4",
+        "rating": 5,
+        "review_text": "Excellent quality and it works exactly as described."
+      },
+      {
+        "reviewer_name": "Customer 5",
+        "rating": 5,
+        "review_text": "Excellent quality and it works exactly as described."
+      },
+      {
+        "reviewer_name": "Customer 6",
+        "rating": 5,
+        "review_text": "A great purchase; the build feels solid and reliable."
+      },
+      {
+        "reviewer_name": "Customer 7",
+        "rating": 5,
+        "review_text": "Very impressed with the performance and value."
+      },
+      {
+        "reviewer_name": "Customer 8",
+        "rating": 5,
+        "review_text": "Excellent quality and it works exactly as described."
+      },
+      {
+        "reviewer_name": "Customer 9",
+        "rating": 5,
+        "review_text": "Excellent quality and it works exactly as described."
+      },
+      {
+        "reviewer_name": "Customer 10",
+        "rating": 5,
+        "review_text": "A great purchase; the build feels solid and reliable."
+      }
+    ]
+  },
+  {
+    "product_id": 26,
+    "average_rating": 5.0,
+    "reviews": [
+      {
+        "reviewer_name": "Customer 1",
+        "rating": 5,
+        "review_text": "Excellent quality and it works exactly as described."
+      },
+      {
+        "reviewer_name": "Customer 2",
+        "rating": 5,
+        "review_text": "A great purchase; the build feels solid and reliable."
+      },
+      {
+        "reviewer_name": "Customer 3",
+        "rating": 5,
+        "review_text": "Very impressed with the performance and value."
+      },
+      {
+        "reviewer_name": "Customer 4",
+        "rating": 5,
+        "review_text": "Excellent quality and it works exactly as described."
+      },
+      {
+        "reviewer_name": "Customer 5",
+        "rating": 5,
+        "review_text": "Excellent quality and it works exactly as described."
+      },
+      {
+        "reviewer_name": "Customer 6",
+        "rating": 5,
+        "review_text": "A great purchase; the build feels solid and reliable."
+      },
+      {
+        "reviewer_name": "Customer 7",
+        "rating": 5,
+        "review_text": "Very impressed with the performance and value."
+      },
+      {
+        "reviewer_name": "Customer 8",
+        "rating": 5,
+        "review_text": "Excellent quality and it works exactly as described."
+      },
+      {
+        "reviewer_name": "Customer 9",
+        "rating": 5,
+        "review_text": "Excellent quality and it works exactly as described."
+      },
+      {
+        "reviewer_name": "Customer 10",
+        "rating": 5,
+        "review_text": "A great purchase; the build feels solid and reliable."
+      }
+    ]
+  },
+  {
+    "product_id": 27,
+    "average_rating": 4.0,
+    "reviews": [
+      {
+        "reviewer_name": "Customer 1",
+        "rating": 5,
+        "review_text": "Excellent quality and it works exactly as described."
+      },
+      {
+        "reviewer_name": "Customer 2",
+        "rating": 5,
+        "review_text": "A great purchase; the build feels solid and reliable."
+      },
+      {
+        "reviewer_name": "Customer 3",
+        "rating": 5,
+        "review_text": "Very impressed with the performance and value."
+      },
+      {
+        "reviewer_name": "Customer 4",
+        "rating": 5,
+        "review_text": "Excellent quality and it works exactly as described."
+      },
+      {
+        "reviewer_name": "Customer 5",
+        "rating": 4,
+        "review_text": "Excellent quality and it works exactly as described."
+      },
+      {
+        "reviewer_name": "Customer 6",
+        "rating": 4,
+        "review_text": "A great purchase; the build feels solid and reliable."
+      },
+      {
+        "reviewer_name": "Customer 7",
+        "rating": 4,
+        "review_text": "Very impressed with the performance and value."
+      },
+      {
+        "reviewer_name": "Customer 8",
+        "rating": 4,
+        "review_text": "Excellent quality and it works exactly as described."
+      },
+      {
+        "reviewer_name": "Customer 9",
+        "rating": 3,
+        "review_text": "Decent product overall, though setup took some patience."
+      },
+      {
+        "reviewer_name": "Customer 10",
+        "rating": 3,
+        "review_text": "Good for the price, but there is room for improvement."
+      }
+    ]
+  },
+  {
+    "product_id": 28,
+    "average_rating": 4.0,
+    "reviews": [
+      {
+        "reviewer_name": "Customer 1",
+        "rating": 5,
+        "review_text": "Excellent quality and it works exactly as described."
+      },
+      {
+        "reviewer_name": "Customer 2",
+        "rating": 5,
+        "review_text": "A great purchase; the build feels solid and reliable."
+      },
+      {
+        "reviewer_name": "Customer 3",
+        "rating": 5,
+        "review_text": "Very impressed with the performance and value."
+      },
+      {
+        "reviewer_name": "Customer 4",
+        "rating": 5,
+        "review_text": "Excellent quality and it works exactly as described."
+      },
+      {
+        "reviewer_name": "Customer 5",
+        "rating": 4,
+        "review_text": "Excellent quality and it works exactly as described."
+      },
+      {
+        "reviewer_name": "Customer 6",
+        "rating": 4,
+        "review_text": "A great purchase; the build feels solid and reliable."
+      },
+      {
+        "reviewer_name": "Customer 7",
+        "rating": 4,
+        "review_text": "Very impressed with the performance and value."
+      },
+      {
+        "reviewer_name": "Customer 8",
+        "rating": 4,
+        "review_text": "Excellent quality and it works exactly as described."
+      },
+      {
+        "reviewer_name": "Customer 9",
+        "rating": 3,
+        "review_text": "Decent product overall, though setup took some patience."
+      },
+      {
+        "reviewer_name": "Customer 10",
+        "rating": 3,
+        "review_text": "Good for the price, but there is room for improvement."
+      }
+    ]
+  },
+  {
+    "product_id": 29,
+    "average_rating": 4.0,
+    "reviews": [
+      {
+        "reviewer_name": "Customer 1",
+        "rating": 5,
+        "review_text": "Excellent quality and it works exactly as described."
+      },
+      {
+        "reviewer_name": "Customer 2",
+        "rating": 5,
+        "review_text": "A great purchase; the build feels solid and reliable."
+      },
+      {
+        "reviewer_name": "Customer 3",
+        "rating": 5,
+        "review_text": "Very impressed with the performance and value."
+      },
+      {
+        "reviewer_name": "Customer 4",
+        "rating": 5,
+        "review_text": "Excellent quality and it works exactly as described."
+      },
+      {
+        "reviewer_name": "Customer 5",
+        "rating": 4,
+        "review_text": "Excellent quality and it works exactly as described."
+      },
+      {
+        "reviewer_name": "Customer 6",
+        "rating": 4,
+        "review_text": "A great purchase; the build feels solid and reliable."
+      },
+      {
+        "reviewer_name": "Customer 7",
+        "rating": 4,
+        "review_text": "Very impressed with the performance and value."
+      },
+      {
+        "reviewer_name": "Customer 8",
+        "rating": 4,
+        "review_text": "Excellent quality and it works exactly as described."
+      },
+      {
+        "reviewer_name": "Customer 9",
+        "rating": 3,
+        "review_text": "Decent product overall, though setup took some patience."
+      },
+      {
+        "reviewer_name": "Customer 10",
+        "rating": 3,
+        "review_text": "Good for the price, but there is room for improvement."
+      }
+    ]
+  },
+  {
+    "product_id": 30,
+    "average_rating": 4.0,
+    "reviews": [
+      {
+        "reviewer_name": "Customer 1",
+        "rating": 5,
+        "review_text": "Excellent quality and it works exactly as described."
+      },
+      {
+        "reviewer_name": "Customer 2",
+        "rating": 5,
+        "review_text": "A great purchase; the build feels solid and reliable."
+      },
+      {
+        "reviewer_name": "Customer 3",
+        "rating": 5,
+        "review_text": "Very impressed with the performance and value."
+      },
+      {
+        "reviewer_name": "Customer 4",
+        "rating": 5,
+        "review_text": "Excellent quality and it works exactly as described."
+      },
+      {
+        "reviewer_name": "Customer 5",
+        "rating": 4,
+        "review_text": "Excellent quality and it works exactly as described."
+      },
+      {
+        "reviewer_name": "Customer 6",
+        "rating": 4,
+        "review_text": "A great purchase; the build feels solid and reliable."
+      },
+      {
+        "reviewer_name": "Customer 7",
+        "rating": 4,
+        "review_text": "Very impressed with the performance and value."
+      },
+      {
+        "reviewer_name": "Customer 8",
+        "rating": 4,
+        "review_text": "Excellent quality and it works exactly as described."
+      },
+      {
+        "reviewer_name": "Customer 9",
+        "rating": 3,
+        "review_text": "Decent product overall, though setup took some patience."
+      },
+      {
+        "reviewer_name": "Customer 10",
+        "rating": 3,
+        "review_text": "Good for the price, but there is room for improvement."
+      }
+    ]
+  }
+]

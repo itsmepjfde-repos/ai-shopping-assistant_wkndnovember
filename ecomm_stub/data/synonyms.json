@@ -1,0 +1,32 @@
+{
+  "jeans": [
+    "denim",
+    "trousers",
+    "pants"
+  ],
+  "black jeans": [
+    "black denim",
+    "black pants",
+    "black trousers"
+  ],
+  "laptop": [
+    "notebook",
+    "computer",
+    "pc"
+  ],
+  "gift": [
+    "present",
+    "birthday gift",
+    "surprise"
+  ],
+  "girlfriend": [
+    "her",
+    "women",
+    "birthday"
+  ],
+  "running shoes": [
+    "sports shoes",
+    "running footwear",
+    "trainers"
+  ]
+}

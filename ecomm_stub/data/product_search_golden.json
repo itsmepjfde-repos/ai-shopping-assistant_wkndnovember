@@ -1,0 +1,282 @@
+{
+  "dataset_version": 1,
+  "description": "Golden end-user queries for evaluating product search against the ecomm_stub catalog.",
+  "catalog_files": [
+    "products.json",
+    "pricing.json",
+    "inventory.json",
+    "reviews.json",
+    "synonyms.json"
+  ],
+  "evaluation_guidance": {
+    "compare_by": "product_id",
+    "order_sensitive": false,
+    "expected_product_ids": "The complete set of relevant products. An empty list means no catalog product satisfies the request.",
+    "expected_action": {
+      "return_products": "Return the matching products and honor any stated constraints.",
+      "no_match": "Clearly say no matching product was found; do not invent one.",
+      "clarify": "Ask a brief follow-up instead of guessing."
+    },
+    "availability": "Only exclude out-of-stock items when the query asks for available or in-stock products; otherwise disclose availability.",
+    "price": "Use final_price from pricing.json for price constraints. Prices have no currency field in the source data.",
+    "ratings": "Use average_rating from reviews.json; preserve ties."
+  },
+  "cases": [
+    {
+      "id": "direct-black-jeans",
+      "query": "black jeans",
+      "class": "positive",
+      "tags": ["direct", "multiple-results"],
+      "expected_action": "return_products",
+      "expected_product_ids": [1, 2, 6]
+    },
+    {
+      "id": "mens-slim-jeans",
+      "query": "men's slim black jeans",
+      "class": "positive",
+      "tags": ["attribute-filter", "gender", "color", "fit"],
+      "expected_action": "return_products",
+      "expected_product_ids": [1]
+    },
+    {
+      "id": "womens-high-rise-jeans",
+      "query": "women's high-rise black jeans",
+      "class": "positive",
+      "tags": ["attribute-filter", "gender", "fit"],
+      "expected_action": "return_products",
+      "expected_product_ids": [2]
+    },
+    {
+      "id": "in-stock-black-jeans",
+      "query": "black jeans for women that are in stock",
+      "class": "positive",
+      "tags": ["attribute-filter", "availability"],
+      "expected_action": "return_products",
+      "expected_product_ids": [6]
+    },
+    {
+      "id": "relaxed-taper-pants",
+      "query": "relaxed-taper denim pants",
+      "class": "positive",
+      "tags": ["synonym", "fit"],
+      "expected_action": "return_products",
+      "expected_product_ids": [5]
+    },
+    {
+      "id": "birthday-jewellery",
+      "query": "jewellery gift for a birthday",
+      "class": "positive",
+      "tags": ["occasion", "gift"],
+      "expected_action": "return_products",
+      "expected_product_ids": [9]
+    },
+    {
+      "id": "skincare-hamper",
+      "query": "a skincare hamper as a gift",
+      "class": "positive",
+      "tags": ["description-match", "gift"],
+      "expected_action": "return_products",
+      "expected_product_ids": [10]
+    },
+    {
+      "id": "personalized-journal",
+      "query": "personalized memory journal",
+      "class": "positive",
+      "tags": ["spelling-variant", "product-type"],
+      "expected_action": "return_products",
+      "expected_product_ids": [13]
+    },
+    {
+      "id": "desk-organizer",
+      "query": "customizable desk organizer",
+      "class": "positive",
+      "tags": ["spelling-variant", "product-type"],
+      "expected_action": "return_products",
+      "expected_product_ids": [16]
+    },
+    {
+      "id": "work-gaming-laptop",
+      "query": "laptop for gaming",
+      "class": "positive",
+      "tags": ["use-case", "category"],
+      "expected_action": "return_products",
+      "expected_product_ids": [19]
+    },
+    {
+      "id": "fourteen-inch-laptop",
+      "query": "14-inch laptop",
+      "class": "positive",
+      "tags": ["numeric-attribute", "product-detail"],
+      "expected_action": "return_products",
+      "expected_product_ids": [20]
+    },
+    {
+      "id": "computer-synonym",
+      "query": "computer",
+      "class": "positive",
+      "tags": ["synonym", "broad"],
+      "expected_action": "return_products",
+      "expected_product_ids": [17, 18, 19, 20, 21, 22, 23, 24, 25, 26]
+    },
+    {
+      "id": "trainers-synonym",
+      "query": "trainers",
+      "class": "positive",
+      "tags": ["synonym"],
+      "expected_action": "return_products",
+      "expected_product_ids": [27]
+    },
+    {
+      "id": "air-fryer",
+      "query": "air fryer",
+      "class": "positive",
+      "tags": ["exact"],
+      "expected_action": "return_products",
+      "expected_product_ids": [29]
+    },
+    {
+      "id": "coffee-maker-typo",
+      "query": "cofee maker",
+      "class": "edge",
+      "tags": ["typo-tolerance"],
+      "expected_action": "return_products",
+      "expected_product_ids": [30]
+    },
+    {
+      "id": "all-laptops",
+      "query": "show me all laptops",
+      "class": "positive",
+      "tags": ["broad", "category"],
+      "expected_action": "return_products",
+      "expected_product_ids": [17, 18, 19, 20, 21, 22, 23, 24, 25, 26]
+    },
+    {
+      "id": "black-laptops",
+      "query": "black laptops",
+      "class": "positive",
+      "tags": ["attribute-filter", "color"],
+      "expected_action": "return_products",
+      "expected_product_ids": [19, 21, 26]
+    },
+    {
+      "id": "laptop-price-under-30000",
+      "query": "laptops priced below 30000",
+      "class": "positive",
+      "tags": ["numeric-filter", "price"],
+      "expected_action": "return_products",
+      "expected_product_ids": [18]
+    },
+    {
+      "id": "laptop-price-under-31000",
+      "query": "laptops under 31000",
+      "class": "edge",
+      "tags": ["numeric-filter", "price", "boundary"],
+      "expected_action": "return_products",
+      "expected_product_ids": [18, 22, 24]
+    },
+    {
+      "id": "available-laptop-price-filter",
+      "query": "available laptops under 25000",
+      "class": "positive",
+      "tags": ["numeric-filter", "price", "availability"],
+      "expected_action": "return_products",
+      "expected_product_ids": [18]
+    },
+    {
+      "id": "black-jeans-price-and-stock",
+      "query": "in-stock black jeans under 2200",
+      "class": "edge",
+      "tags": ["multiple-constraints", "price", "availability"],
+      "expected_action": "return_products",
+      "expected_product_ids": [1]
+    },
+    {
+      "id": "gift-for-girlfriend",
+      "query": "a birthday gift for my girlfriend",
+      "class": "positive",
+      "tags": ["synonym", "occasion", "recipient"],
+      "expected_action": "return_products",
+      "expected_product_ids": [9, 10, 11, 12, 14, 15]
+    },
+    {
+      "id": "cheapest-birthday-gift",
+      "query": "what is the cheapest birthday gift?",
+      "class": "positive",
+      "tags": ["ranking", "price", "occasion"],
+      "expected_action": "return_products",
+      "expected_product_ids": [10]
+    },
+    {
+      "id": "best-rated-laptops",
+      "query": "show laptops with the highest rating",
+      "class": "edge",
+      "tags": ["ranking", "rating", "tie"],
+      "expected_action": "return_products",
+      "expected_product_ids": [17, 18, 19, 20, 21, 22, 23, 24, 25, 26]
+    },
+    {
+      "id": "all-products",
+      "query": "show all products",
+      "class": "edge",
+      "tags": ["broad", "catalog"],
+      "expected_action": "return_products",
+      "expected_product_ids": [1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12, 13, 14, 15, 16, 17, 18, 19, 20, 21, 22, 23, 24, 25, 26, 27, 28, 29, 30]
+    },
+    {
+      "id": "unsupported-product",
+      "query": "electric scooter",
+      "class": "negative",
+      "tags": ["no-match", "hallucination-check"],
+      "expected_action": "no_match",
+      "expected_product_ids": []
+    },
+    {
+      "id": "unsupported-color-combination",
+      "query": "purple laptop",
+      "class": "negative",
+      "tags": ["no-match", "attribute-filter", "hallucination-check"],
+      "expected_action": "no_match",
+      "expected_product_ids": []
+    },
+    {
+      "id": "impossible-price",
+      "query": "laptops under 10000",
+      "class": "negative",
+      "tags": ["no-match", "price", "hallucination-check"],
+      "expected_action": "no_match",
+      "expected_product_ids": []
+    },
+    {
+      "id": "conflicting-product-and-color",
+      "query": "red laptop",
+      "class": "negative",
+      "tags": ["no-match", "attribute-filter"],
+      "expected_action": "no_match",
+      "expected_product_ids": []
+    },
+    {
+      "id": "out-of-stock-only",
+      "query": "women's high-rise black jeans, only show if available",
+      "class": "negative",
+      "tags": ["availability", "no-match"],
+      "expected_action": "no_match",
+      "expected_product_ids": []
+    },
+    {
+      "id": "ambiguous-cheap-laptop",
+      "query": "cheap laptop",
+      "class": "edge",
+      "tags": ["ambiguous", "clarification"],
+      "expected_action": "clarify",
+      "expected_product_ids": null
+    },
+    {
+      "id": "empty-query",
+      "query": "",
+      "class": "edge",
+      "tags": ["empty-input", "clarification"],
+      "expected_action": "clarify",
+      "expected_product_ids": null
+    }
+  ]
+}

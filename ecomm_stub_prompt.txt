@@ -1,0 +1,292 @@
+**Generate a Python FastAPI Stub Project for a Shopping Assistant Agent**
+
+Create a lightweight Python project using FastAPI that simulates a small e-commerce backend for developing, testing, and demonstrating a Shopping Assistant AI Agent.
+
+The objective is to provide realistic mock APIs and data without relying on any external services or databases. The project should be simple, easy to understand, and suitable for agent development and demonstrations.
+
+## Technical Requirements
+
+- Python 3.11+
+- FastAPI for REST APIs
+- Pydantic models for request/response validation
+- Swagger/OpenAPI documentation
+- Type hints throughout the codebase
+- Structured project layout
+- JSON-based mock data storage
+- Basic error handling
+- README with setup instructions
+
+---
+
+## Project Structure
+
+```text
+shopping-assistant/
+│
+├── app.py
+├── routes/
+│   ├── products.py
+│   ├── pricing.py
+│   ├── inventory.py
+│   └── reviews.py
+│
+├── services/
+│   ├── product_service.py
+│   ├── pricing_service.py
+│   ├── inventory_service.py
+│   └── review_service.py
+│
+├── models/
+│   └── schemas.py
+│
+├── data/
+│   ├── products.json
+│   ├── pricing.json
+│   ├── inventory.json
+│   ├── reviews.json
+│   └── synonyms.json
+│
+├── utils/
+│   ├── data_generator.py
+│   └── search_util.py
+│
+├── requirements.txt
+└── README.md
+```
+
+---
+
+## Dataset Requirements
+
+Create mock datasets stored as JSON files.
+
+Constraints:
+
+- Maximum 30 products
+- 3-5 categories
+- 3-5 brands
+- Randomised prices
+- Randomised stock levels
+- Randomised ratings
+- Randomly generated review comments
+
+Example categories:
+
+- Electronics
+- Footwear
+- Fashion
+- Home Appliances
+- Sports
+
+---
+
+## Product API
+
+### Endpoint 1
+
+**GET /products**
+
+Supports intelligent search.
+
+Query Parameters:
+
+- q (optional)
+
+Search should work across:
+
+- Product name
+- Description
+- Category
+- Tags
+
+### Search Features
+
+The search implementation should support:
+
+- Case-insensitive search
+- Partial matches
+- Fuzzy matching
+- Synonym matching
+- Relevance scoring
+
+Example behaviour:
+
+| User Search | Expected Matches |
+|------------|------------------|
+| shoe | shoes, running shoes, sports shoes |
+| shoes | footwear products |
+| footwear | shoes, sneakers, sandals |
+| mobile | smartphones |
+| tv | televisions |
+| laptop | notebook computers |
+
+Create a simple `synonyms.json` file such as:
+
+```json
+{
+  "shoe": ["shoes", "footwear", "sneakers"],
+  "mobile": ["smartphone", "phone"],
+  "tv": ["television", "smart tv"]
+}
+```
+
+Use RapidFuzz (or similar library) for fuzzy matching.
+
+Response fields:
+
+- product_id
+- name
+- category
+- relevance_score
+
+Results should be sorted by relevance score descending.
+
+---
+
+### Endpoint 2
+
+**GET /products/{product_id}**
+
+Returns product details.
+
+Fields:
+
+- product_id
+- name
+- description
+- category
+- brand
+
+---
+
+## Pricing API
+
+### Endpoint
+
+**GET /pricing/{product_id}**
+
+Returns pricing details for a product.
+
+Fields:
+
+- product_id
+- price
+- discount_percent
+- final_price
+
+Randomly generate discounts between 0% and 30%.
+
+---
+
+## Inventory API
+
+### Endpoint
+
+**GET /inventory/{product_id}**
+
+Returns stock information.
+
+Fields:
+
+- product_id
+- stock_quantity
+- available
+
+Rules:
+
+- available = true when stock > 0
+- available = false when stock = 0
+
+---
+
+## Reviews API
+
+### Endpoint
+
+**GET /reviews/{product_id}**
+
+Returns review details.
+
+Fields:
+
+- product_id
+- average_rating
+- reviews
+
+Return only the top 10 reviews.
+
+Review Fields:
+
+- reviewer_name
+- rating
+- review_text
+
+Generate realistic positive, neutral and negative reviews.
+
+---
+
+## Mock Data Generation Script
+
+Create a utility script that:
+
+- Generates up to 30 products
+- Generates pricing data
+- Generates inventory data
+- Generates reviews
+- Creates synonym mappings
+- Links all records using product_id
+
+The script should be runnable independently to regenerate all mock data.
+
+---
+
+## Error Handling
+
+Return appropriate errors:
+
+- Product not found
+- Invalid product id
+- Empty search results
+
+Use FastAPI exception handling and meaningful error messages.
+
+---
+
+## Sample Responses
+
+Include sample request and response payloads for all APIs.
+
+---
+
+## Deliverables
+
+Generate the complete runnable FastAPI project including:
+
+1. Folder structure
+2. API routes
+3. Service layer implementation
+4. Pydantic models
+5. Mock data generation script
+6. JSON sample datasets
+7. requirements.txt
+8. README.md
+9. Sample API requests and responses
+
+The solution should be intentionally lightweight and designed specifically for building and testing AI Shopping Assistant agents that need to perform:
+- Product search
+- Product lookup
+- Price lookup
+- Inventory lookup
+- Review retrieval
+- Basic product recommendations through intelligent search matching
+
+
+
+i want to generate langchain based agentic ai app . the agent wil recieve the natural language requirment from the customer. intent identification, calling multiple tools , based on the response, llm should provide the recommended products. 
+example ask from customer : I need a black jean with price less than 2000 rs with good quality
+I need a mobile with good performance and good reviews and rating. 
+
+Tools that wil be available are 1. catalogue api 2. pricing api 3. inventory api, reviews api
+output should have recommendation 1 or more products, comparison and reasoning for recomendation.
+
+tool calling, llm calling and other has to follow best practices of lang chain.
